@@ -36,14 +36,23 @@
    * Maze-Solving
       * When solving the maze, the player takes control of a ‘hero’ sprite, and attempts to move them through the maze 
         until it is either solved or they give up. 
-
-
-
-
+      * There is an idea to have the ‘hero sprite’ to leave behind a string or something to a. answer the question of how 
+        the hero escapes and b. ensure the player doesn’t get too confused/lost and knows if they’ve been in a certain 
+        direction
+         * Perhaps give the maze-creator player the option of turning this on or off? OR maybe give the player solving the 
+           maze of turning this function on or off - if it is off they get a special ribbon or something next to the maze 
+           name.
 
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
+   * Level design isn’t really a factor in this game. Because of the way the game functions, it is up to the players 
+     themselves to create interesting and difficult levels! 
+      * Potentially could come up with some mazes myself and have a challenge mode with extra rewards etc. 
+      * Could come up with a short campaign in a dungeon where each time the player beats a level they move down a level?
+      * The game essentially has an eternally self-propagating level creation system as long as it has players. 
+
+
 
 [Back to top ^](#)
 
@@ -54,8 +63,16 @@
 #### Scenes
 * [list the different scenes/screens used in the game]
 
+
 #### Controls/Input
 [describe the control scheme used in the game]
+   * Maze Building
+      * When a player is building a maze they will click on the squares of the grid map to turn a wall on or off. Their is 
+        a much higher chance that the player is building a wall than anything else so having the default piece that is 
+        placed be a wall makes sense. 
+      * I have though of two ways of having the player place other pieces
+
+
 
 #### Classes/SKS
 * Classes
