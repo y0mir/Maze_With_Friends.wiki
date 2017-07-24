@@ -189,6 +189,11 @@ _finishing a playable build_
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
+   * Finish game functionality - toolBox/extra tiles etc. 
+   * Work on camera and implement actual movement for the mouseHero(pending assets)
+   * Implement a way to save a maze as a specific name/give it a #?
+   * Spruce up main menu a bit, thinking to make it somewhat 
+   * Begin to implement user functionality with fireBase
 
 #### Week 5
 _starting the polish_
